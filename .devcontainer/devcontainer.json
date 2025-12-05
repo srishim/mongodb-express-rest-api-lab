@@ -1,0 +1,21 @@
+{
+  "name": "MongoDB Express Blog",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+
+  "postCreateCommand": "npm install --prefix server",
+
+  "forwardPorts": [5050, 3000],
+  "portsAttributes": {
+    "5050": { "label": "Express API" }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bruno-api-client.bruno"
+      ]
+    }
+  },
+
+  "remoteUser": "node"
+}
